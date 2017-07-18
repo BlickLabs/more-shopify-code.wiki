@@ -28,3 +28,10 @@ function checkAgreement() {
 ```
 
 
+In your custom-css file add the follow code
+```
+#checkout:disabled, #paypal-express-button:disabled {
+    background: #d8d8d8 !important;
+    cursor: not-allowed;
+}
+```
