@@ -1,3 +1,3 @@
 # Steps
-## Describe steps for liquid code (attachment images and final results)
+## Describe steps for liquid code (attach images and final results)
 
