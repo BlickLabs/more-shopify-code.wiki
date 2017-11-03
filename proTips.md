@@ -1,6 +1,6 @@
 # Slick version
 
-# Remove slick height of debut (remember only in mobile)
+# Remove slick height of debut template (remember only in mobile)
 
 ```CSS
 .slideshow.slideshow--medium {
