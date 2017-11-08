@@ -224,7 +224,7 @@ $('.logo-bar_carroussel').slick({
 
 ```
 
-Any questions ask our guro @Enrique199413  :simple_smile:
+Any questions ask our guru @Enrique199413  :simple_smile:
 
 
 ***
